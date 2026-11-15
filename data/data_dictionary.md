@@ -21,7 +21,7 @@ One row per company per quarter, Q1 2019 to Q4 2025. The sample has the ten high
 |---|---|
 | `rank`, `company`, `homepage` | As in `companies.csv` |
 | `quarter` | Calendar quarter, such as `2022Q4` |
-| `status` | `ok`: page fetched and parsed. `thin_text`: fetched, but under 200 characters of visible text, usually a page built with JavaScript. `no_capture`: the Wayback Machine has no usable capture that quarter. `fetch_failed`: the capture couldn't be downloaded. `not_fetched`: not downloaded yet |
+| `status` | `ok`: page fetched and parsed. `thin_text`: fetched, but under 200 characters of visible text, usually a page built with JavaScript. `error_page`: the archive saved an error message instead of the homepage, such as Canva's "Unsupported client" page. `no_capture`: the Wayback Machine has no usable capture that quarter. `fetch_failed`: the capture couldn't be downloaded. `not_fetched`: not downloaded yet |
 | `capture_date` | Date of the capture that was parsed. When the archived homepage redirected, this is the date of the page it redirected to |
 | `final_host` | The site the archived page came from after any redirects, such as `gomotive.com` for KeepTruckin |
 | `redirected` | `True` if `final_host` is not the `homepage` looked up, usually because the company changed its domain |
@@ -33,4 +33,4 @@ One row per company per quarter, Q1 2019 to Q4 2025. The sample has the ten high
 | `machine_learning_count` | Times "machine learning" appears, any case |
 | `generative_count` | Times "generative" appears as a whole word, any case |
 | `ai_terms_total` | The four counts added up |
-| `mentions_ai` | `True` if `ai_terms_total` is more than 0. Empty when there was no usable page, so a missing quarter never counts as "no AI" |
+| `mentions_ai` | `True` if `ai_terms_total` is more than 0. Empty unless `status` is `ok`, so a missing or thin page never counts as "no AI" |

@@ -6,3 +6,5 @@ api_keys.json
 cache/
 wayback_cache/
 data/homepages_clean.csv
+.virtual_documents/
+anaconda_projects/

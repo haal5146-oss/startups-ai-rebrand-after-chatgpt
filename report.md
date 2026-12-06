@@ -142,4 +142,4 @@ For founders, this says AI on the homepage has gone from something some companie
 
 ## AI use
 
-I used Claude (Anthropic) as a helper throughout this project. It helped me write and debug `collect.py` and the notebook, make the figures, and draft and edit the README and this report from my results. I chose the question, the company list and the method, ran the collection, and checked the numbers in this report against the notebook output.
+I used Claude to help formalize this paper to make this paper as strongly served as possible in an academic setting. In addition to that, I also used it to help me draft my read me, and trouble shoot problems I encountered in my code for my findings. I also used it to help snap screenshots and generate images for findings.
